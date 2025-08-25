@@ -1,0 +1,2494 @@
+<!DOCTYPE html><html id="home" dir="ltr" lang="en-US" class="webp webp-alpha webp-animation webp-lossless"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="preload" href="#" as="font" type="font/woff2" crossorigin="">
+    <!--Common CSS-->
+    <link rel="stylesheet" type="text/css" href="css/allfile.css">
+    <link rel="stylesheet" type="text/css" href="css/all-custom.css">
+    <link rel="stylesheet" type="text/css" href="css/all-responsive.css">
+    <link rel="stylesheet" type="text/css" href="css/internal.css">
+
+
+    <!--End Common CSS-->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- Meta Title -->
+    <title>
+        Codename You
+    </title>
+    <!-- Meta Description -->
+    <meta name="description" content="">
+    <!-- Meta Keywords -->
+    <meta name="keywords" content="">
+
+    <link rel="shortcut icon" href="images/logo.svg" type="image/x-icon">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <!-- Include Swiper CSS -->
+    <link rel="stylesheet" href="css/swiper-bundle.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="css2" rel="stylesheet">
+    <style>
+        .sec-img {
+            height: 75vh;
+            object-fit: cover;
+            object-position: 30% 100%;
+            width: 100%;
+        }
+
+        .sec-img-second {
+            height: 80vh;
+            object-fit: cover;
+            object-position: center;
+            width: 100%;
+        }
+
+        .sec-img-last {
+            height: 100vh !important;
+            object-fit: cover;
+            object-position: center;
+            width: 100%;
+        }
+
+        @media only screen and (max-width:768px) {
+
+            .sec-img,
+            .sec-img-second,
+            .sec-img-last {
+                height: auto !important;
+                object-fit: cover;
+                object-position: center;
+                width: 100%;
+            }
+        }
+
+        .sm1-form-control {
+            display: block;
+            width: 100%;
+            border: none;
+            border-bottom-width: medium;
+            border-bottom-style: none;
+            border-bottom-color: currentcolor;
+            padding: 15px;
+            background-color: transparent;
+            border-radius: 0;
+            resize: none;
+            color: #7e6e50;
+            font-size: 14px;
+            border: 1px solid #7e6e50;
+            margin-bottom: 25px;
+            border-radius: 5px;
+        }
+
+        input[type="hidden"],
+        #hidden-form-type {
+            display: none !important;
+            visibility: hidden !important;
+        }
+
+        /* Basic modal styling */
+        .theme-modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.5);
+            justify-content: center;
+            align-items: center;
+            z-index: 9999;
+        }
+
+        .theme-modal.is-active {
+            display: flex;
+        }
+
+        .theme-modal-card {
+            background: #7e6e50;
+            padding: 2rem;
+            max-width: 500px;
+            width: 90%;
+            border-radius: 8px;
+            position: relative;
+        }
+
+        .close {
+            position: absolute;
+            top: -5px;
+            right: -5px;
+            background: none;
+            border: none;
+            cursor: pointer;
+        }
+
+        .close:hover {
+            background: transparent !important;
+        }
+
+        input[type="hidden"] {
+            display: none !important;
+        }
+
+        .col-form {
+            margin-bottom: 15px;
+        }
+
+        .text-center {
+            text-align: center;
+        }
+
+        .theme-btn {
+            padding: 10px 20px;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header id="header">
+        <div class="columns is-vcentered is-mobile is-gapless">
+            <div class="column col-header col-middle">
+                <div class="theme-logo">
+                    <a href="./">
+                        <picture>
+                            <source srcset="images/logo.svg" type="image/webp">
+                            <source srcset="images/logo.svg" type="image/jpeg">
+                            <img src="images/logo.svg" style="width: 84px !important; height: 80px !important">
+                        </picture>
+                    </a>
+                </div>
+            </div>
+            <div class="column col-header col-middle">
+                <div class="header-primary-menu-wrapper">
+                    <div class="header-primary-menu-wrapper-inner">
+                        <div id="menu-trigger" class="menu-trigger insomenu-bars" onclick="menuresponsive()">
+                            <span></span>
+                        </div>
+                        <nav id="header-primary-menu">
+                            <ul id="header1__menu1" class="header__menu1">
+                                <li class="header__menu-item">
+                                    <a class="header__menu-link active" href="#section-overview" onclick="menuresponsiveclose()">
+                                        Overview
+                                    </a>
+                                </li>
+                                <li class="header__menu-item">
+                                    <a class="header__menu-link" href="#section-cost-sheet" onclick="menuresponsiveclose()">
+                                        Configuration
+                                    </a>
+                                </li>
+                                <li class="header__menu-item">
+                                    <a class="header__menu-link" href="#section-amenities" onclick="menuresponsiveclose()">
+                                        Amenities
+                                    </a>
+                                </li>
+                                <li class="header__menu-item">
+                                    <a class="header__menu-link" href="#section-floorplans" onclick="menuresponsiveclose()">
+                                        Plans
+                                    </a>
+                                </li>
+                                <li class="header__menu-item">
+                                    <a class="header__menu-link" href="#section-connectivity" onclick="menuresponsiveclose()">
+                                        Connectivity
+                                    </a>
+                                </li>
+                                <li class="header__menu-item">
+                                    <a class="header__menu-link" href="#section-gallery" onclick="menuresponsiveclose()">
+                                        Gallery
+                                    </a>
+                                </li>
+
+                                <li class="header__menu-item">
+                                    <a class="header__menu-link" href="#section-about-developer" onclick="menuresponsiveclose()">
+                                        About the Developer
+                                    </a>
+                                </li>
+                            </ul>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+            <div class="column col-header col-middle" style="
+            display: flex;
+            align-items: center;
+            justify-content: space-between;">
+                <!-- Logo -->
+
+                <!-- Phone Number Link -->
+                <div class="mblhide">
+                    <a href="tel:+919071003079" class="configuration-btn theme-btn logoside">9071003079</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+
+    <a href="tel:+919071003079" class="call-btn mblhide">
+        <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather feather-phone">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z">
+            </path>
+        </svg>
+    </a>
+
+    <div class="mblhide">
+        <a href="javascript:void(0)" class="sticky-btn-enquire" onclick="openForm('enquire')">Enquire Now</a>
+    </div>
+
+    <a href="javascript:void(0)" class="sticky-btn-enquire" onclick="openForm('enquire')">Enquire Now</a>
+    <a href="javascript:void(0)" class="sticky-btn-enquire sticky-brochure" onclick="openForm('brochure')">Download
+        Brochure</a>
+
+    <div id="register-modal" class="theme-modal">
+        <div class="theme-modal-background"></div>
+        <div class="theme-modal-card">
+            <button class="close close1" aria-label="close" onclick="closeForm()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-x">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="theme-modal-card-body">
+                <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF8&orgId=00DIU000003p7Eu" method="POST" autocomplete="off">
+
+                    <!-- Hidden Fields -->
+                    <input type="hidden" name="oid" value="00DIU000003p7Eu">
+                    <input type="hidden" name="retURL" value="https://abheeventures.com/codenameyou.com/">
+
+                    <h3 id="leadmodaltitle" class="modal-title">Enquire Now</h3>
+                    <div class="row-form" id="leadForm-note"></div>
+
+                    <div class="row-form">
+
+                        <!-- Last Name (mapped from Name) -->
+                        <div class="col-form">
+                            <input type="text" class="sm-form-control custom-phone-control" name="last_name" id="last_name" placeholder="Name*" minlength="1" maxlength="80" required="">
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="col-form">
+                            <input type="text" class="sm-form-control custom-phone-control" name="phone" placeholder="Mobile number*" maxlength="40" required="">
+                        </div>
+
+                        <!-- Email -->
+                        <div class="col-form">
+                            <input type="email" class="sm-form-control custom-phone-control" name="email" placeholder="Email*" maxlength="80" required="">
+                        </div>
+
+                        <!-- Message (mapped to Description) -->
+                        <div class="col-form">
+                            <textarea name="description" class="sm-form-control custom-phone-control" placeholder="Message" rows="4" cols="50" required=""></textarea>
+                        </div>
+                        <input type="hidden" name="00NIU00000P7W3m" value="CODENAME : YOU">
+                        <input type="hidden" name="00NIU00000P7W3c" value="Direct">
+
+                        <input type="hidden" name="00NIU00000P7W3h" value="Website">
+
+
+
+
+                        <!-- Submit Button -->
+                        <div class="col-md-12 text-center mt-5">
+                            <button class="text-center submitBtn white-btn theme-btn" style="width: 100%" type="submit" name="submit" id="leadForm-btn">
+                                Submit
+                            </button>
+                        </div>
+
+                    </div>
+                </form>
+
+            </div>
+        </div>
+    </div>
+
+    <div id="register-modal" class="theme-modal">
+        <div class="theme-modal-card">
+            <button class="close" aria-label="close" onclick="closeForm()">
+                ✕
+            </button>
+            <div class="theme-modal-card-body">
+                <form action="#" method="post" autocomplete="off" id="leadForm1">
+                    <h3 id="leadmodaltitle" class="modal-title">Enquire Now</h3>
+                    <div class="row-form" id="leadForm1-note"></div>
+                    <div class="row-form">
+                        <div class="col-form">
+                            <input type="text" name="name" placeholder="Name*" required="">
+                        </div>
+                        <div class="col-form">
+                            <input type="number" name="phone" placeholder="Mobile number*" required="">
+                        </div>
+                        <div class="col-form">
+                            <input type="email" name="email" placeholder="Email*" required="">
+                        </div>
+                        <div class="col-form">
+                            <textarea name="message" placeholder="Message" required=""></textarea>
+                        </div>
+                        <div class="col-form text-center">
+                            <button type="submit" id="leadForm1-btn" class="theme-btn">Submit</button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!--
+
+    <div class="sticky-btn-container deskhide">
+        <a style="
+          display: flex;
+          align-items: center;
+          text-align: left;
+          color: #fff;
+          margin: 0;
+        " href="javascript:void(0)" class="sticky-btn sticky-brochure" onclick="openForm('plans')">
+            <img src="images/mail.svg" style="width: 20px">
+              Enquire</a>
+
+
+
+        <a href="https://api.whatsapp.com/send?phone=+919071003079&text=Hello, I'm interested in Codename You."
+            target="_blank" style="
+          display: flex;
+          align-items: center;
+          text-align: left;
+          color: #fff;
+          margin: 0;
+        " class="sticky-btn"><img src="images/call.svg" style="width: 20px">
+              Whatsapp</a>
+    </div>-->
+
+    <!-- <div id="register-modal" class="theme-modal">
+        <div class="theme-modal-background"></div>
+        <div class="theme-modal-card">
+            <button class="close close1" aria-label="close" onclick="closeForm()">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewbox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="feather feather-x">
+                    <line x1="18" y1="6" x2="6" y2="18"></line>
+                    <line x1="6" y1="6" x2="18" y2="18"></line>
+                </svg>
+            </button>
+            <div class="theme-modal-card-body">
+                <form action="#" method="post" autocomplete="off" id="leadForm1">
+
+                    <h3 id="leadmodaltitle" class="modal-title">Enquire Now</h3>
+                    <div class="row-form" id="leadForm1-note"></div>
+                    <div class="row-form">
+                        <div class="col-form">
+                            <input type="text" class="sm-form-control custom-phone-control" name="name" id="name"
+                                placeholder="Name*" minlength="1" maxlength="100" required="">
+                        </div>
+                        <div class="col-form">
+                            <input type="number" class="sm-form-control custom-phone-control" name="phone"
+                                placeholder="Mobile number*" required="">
+                        </div>
+                        <div class="col-form">
+                            <input type="email" class="sm-form-control custom-phone-control" name="email"
+                                placeholder="Email*" required="">
+                        </div>
+                        <div class="col-form">
+                            <textarea name="message" class="sm-form-control custom-phone-control" placeholder="Message"
+                                required></textarea>
+
+                        </div>
+                        <div class="col-md-12 text-center">
+                            <button class="text-center submitBtn white-btn theme-btn" style="width: 100%" type="submit"
+                                name="submit" id="leadForm1-btn">
+                                Submit
+                            </button>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div> -->
+
+
+
+
+    <section id="section-banner" class="section section-banner p-0">
+        <div class="">
+            <!-- <video autoplay loop muted playsinline class="banner-video">
+                <source src="images/bannervideo.mp4" type="video/mp4" />
+                Your browser does not support the video tag.
+            </video> -->
+            <img src="images/web-banner-01.webp" style="width: 100%;height: 100%; object-fit: cover;object-position: center;" class="laptopimg" alt="Banner">
+            <img src="images/LP-Banner-%28MS%29-03.webp" style="width: 100%;height: 100%; object-fit: cover;object-position: center;margin-top: 28px;" class="mobileimg" alt="Banner">
+        </div>
+    </section>
+    <style>
+        .laptopimg {
+            display: none;
+        }
+
+        .mobileimg {
+            display: block;
+        }
+
+        @media screen and (min-width: 768px) {
+            .laptopimg {
+                display: block;
+            }
+
+            .mobileimg {
+                display: none;
+            }
+        }
+    </style>
+
+    <section class="main_hero_section deskcss1">
+        <!-- hero left  -->
+        <div class="hero_left deskcss mblcss">
+            <!--<h2>ParkHills by Stone & Acres </h2>-->
+
+            <div class="specs mblimg deskimga">
+                <div class="price mblhide" style="width: 75%">
+                    <h2 style="text-transform: uppercase; font-size: 26px">
+                        Codename You
+                    </h2>
+                    <p style="margin-bottom: 0px !important">
+                        <svg width="12" height="15" viewBox="0 0 12 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6.125 0.265625C4.64403 0.267305 3.2242 0.856361 2.177 1.90356C1.1298 2.95077 0.540743 4.3706 0.539062 5.85156C0.539062 10.6313 5.61719 14.2413 5.83364 14.3923C5.91903 14.4521 6.02075 14.4842 6.125 14.4842C6.22925 14.4842 6.33097 14.4521 6.41636 14.3923C6.63281 14.2413 11.7109 10.6313 11.7109 5.85156C11.7093 4.3706 11.1202 2.95077 10.073 1.90356C9.0258 0.856361 7.60597 0.267305 6.125 0.265625ZM6.125 3.82031C6.52674 3.82031 6.91946 3.93944 7.2535 4.16264C7.58754 4.38584 7.84789 4.70307 8.00163 5.07424C8.15537 5.4454 8.1956 5.85382 8.11722 6.24784C8.03884 6.64186 7.84539 7.0038 7.56131 7.28787C7.27724 7.57195 6.9153 7.76541 6.52128 7.84378C6.12725 7.92216 5.71884 7.88193 5.34767 7.72819C4.97651 7.57445 4.65927 7.3141 4.43608 6.98006C4.21288 6.64603 4.09375 6.25331 4.09375 5.85156C4.09375 5.31284 4.30776 4.79619 4.68869 4.41525C5.06962 4.03432 5.58628 3.82031 6.125 3.82031Z" fill="black" fill-opacity="0.4"></path>
+                        </svg>
+                        Sarjapur – Attibele Road Bangalore
+                    </p>
+
+                    <p style="font-size: 15px; color: green; font-weight: 700;">
+                        EOI is open | Plots next to S.W.I.F.T. City
+                    </p>
+                </div>
+                <div class="price mblhide" style="display: none">
+                    <img src="images/offer.png" style="width: 190px" alt="Price Image">
+                </div>
+
+                <div class="deskhide" style="display: flex;flex-wrap: wrap;align-items: center;gap: 10px;">
+                    <div style="width: 100%;text-align: left;font-size: 22px;font-weight: bold;">
+                        Codename You
+                    </div>
+                    <p style="margin-bottom: 0px !important">
+                        <svg width="12" height="15" viewBox="0 0 12 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M6.125 0.265625C4.64403 0.267305 3.2242 0.856361 2.177 1.90356C1.1298 2.95077 0.540743 4.3706 0.539062 5.85156C0.539062 10.6313 5.61719 14.2413 5.83364 14.3923C5.91903 14.4521 6.02075 14.4842 6.125 14.4842C6.22925 14.4842 6.33097 14.4521 6.41636 14.3923C6.63281 14.2413 11.7109 10.6313 11.7109 5.85156C11.7093 4.3706 11.1202 2.95077 10.073 1.90356C9.0258 0.856361 7.60597 0.267305 6.125 0.265625ZM6.125 3.82031C6.52674 3.82031 6.91946 3.93944 7.2535 4.16264C7.58754 4.38584 7.84789 4.70307 8.00163 5.07424C8.15537 5.4454 8.1956 5.85382 8.11722 6.24784C8.03884 6.64186 7.84539 7.0038 7.56131 7.28787C7.27724 7.57195 6.9153 7.76541 6.52128 7.84378C6.12725 7.92216 5.71884 7.88193 5.34767 7.72819C4.97651 7.57445 4.65927 7.3141 4.43608 6.98006C4.21288 6.64603 4.09375 6.25331 4.09375 5.85156C4.09375 5.31284 4.30776 4.79619 4.68869 4.41525C5.06962 4.03432 5.58628 3.82031 6.125 3.82031Z" fill="black" fill-opacity="0.4"></path>
+                        </svg>
+                        Sarjapur – Attibele Road Bangalore
+                    </p>
+
+                    <p style="font-size: 15px; color: green; font-weight: 700;">
+                        EOI is open | Plots next to S.W.I.F.T. City
+                    </p>
+                    <div class="deskhide" style="text-align: -webkit-center; width: 100%; display: none">
+                        <img src="images/offer.png" alt="Price Image" style="max-width: 49%; height: auto; padding-top: 10px">
+                    </div>
+                </div>
+            </div>
+
+            <div class="specs mblimg1">
+                <div class="price">
+                    Plot
+                    <p style="color: green; font-weight: 700;">1200 - 1500 sqft </p>
+
+                </div>
+                <div class="price">
+                    ₹ 78 Lacs*
+                    <p style="color: green; font-weight: 700;">Onwards</p>
+                </div>
+            </div>
+
+            <button class="main_sec_button" onclick="openForm('pricebreakup')">
+                Enquire Now!
+            </button>
+
+            <img src="images/Vector.webp" alt="backgroung image" class="hero_left_bg_img">
+        </div>
+
+
+        <!-- <div class="hero_right deskhide">
+            <div class="form_container">
+                <h1>
+                    Unlock the <span style="color: #16568f">Best Offers</span> on This
+                    Project
+                </h1>
+              
+                <div class="carousel">
+                    <div class="slides">
+                        <div class="slide" id="slide-">
+                            <p>Location : Sarjapur – Attibele Road Bangalore</p>
+                        </div>
+
+                        <div class="slide" id="slide-">
+                            <p>Current Status : Pre-launch</p>
+                        </div>
+
+                        <div class="slide" id="slide-">
+                            <p>Plot Size : 1200 - 1500 Sq.Ft.</p>
+                        </div>
+                    </div>
+
+                    <div class="radio-buttons">
+                        <div class="radio-button active" onclick="goToSlide(0)"></div>
+                        <div class="radio-button" onclick="goToSlide(1)"></div>
+                        <div class="radio-button" onclick="goToSlide(2)"></div>
+                    </div>
+                </div>
+                <br>
+                <form action="" method="post" autocomplete="off" id="leadForm3">
+
+                    <div class="row-form" id="leadForm3-note"></div>
+                    <div class="row-form">
+                        <div class="col-form">
+                            <input type="text" class="sm1-form-control custom-phone-control" name="name" id="name"
+                                placeholder="Name*" minlength="1" maxlength="100" required="">
+                        </div>
+                        <div class="col-form">
+                            <input type="number" class="sm1-form-control custom-phone-control" name="phone"
+                                placeholder="Mobile number*" required="">
+                        </div>
+                        <div class="col-form">
+                            <input type="email" class="sm1-form-control custom-phone-control" name="email"
+                                placeholder="Email*" required="">
+                        </div>
+                        <div class="col-form">
+                            <textarea name="message" class="sm1-form-control custom-phone-control" placeholder="Message"
+                                required></textarea>
+
+                        </div>
+                        <div class="col-md-12 text-center">
+                           
+                            <button class="text-center submitBtn configuration-btn theme-btn" style="
+                                padding: 8px 14px;
+                                border-radius: 8px;
+                                border: 1px solid var(--primary-color);
+                                color: #ffffff;
+                                background-color: var(--primary-color);
+                                font-size: 16px;
+                                font-weight: 600;
+                                line-height: 24px;
+                                text-align: center;
+                                width: 100%;
+                                margin-top: 30px;;
+                                outline: none;" type="submit" name="submit" id="leadForm3-btn">
+                                Submit
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                <div class="talk_to_expert">
+                    Talk to our expert <a href="tel:+919071003079">9071003079</a>
+                </div>
+            </div>
+        </div> -->
+    </section>
+
+    <section id="section-overview" class="section section-overview">
+        <div class="container overview-detail">
+            <div class="columns is-mobile is-multiline is-vcentered overview-cols">
+                <div class="column is-12-mobile is-4-tablet is-4-desktop is-4-widescreen js-scroll fade-in-left scrolled overview-col">
+                    <div class="overview-img">
+                        <picture class="artistic-impression">
+                            <source srcset="Project.html" type="image/png">
+                            <source srcset="Project.html" type="image/png">
+                            <img src="images/Project%20Overview.png" width="431" height="575" alt="Overview Images">
+                        </picture>
+                    </div>
+                </div>
+                <div class="column is-12-mobile is-7-tablet is-7-desktop is-7-widescreen js-scroll fade-in-right scrolled overview-col" id="downloadbrochure">
+                    <div class="section-title" style="margin-bottom: 15px;">
+                        <h1>overview</h1>
+                        <span class="title-tagline">
+                            Welcome to <b>Codename YOU</b>, where peace meets potential and your vision of home takes
+                            shape.</span>
+                    </div>
+                    <div class="overview-desc-inner dark" style="text-align: justify">
+                        <p>
+                            Presenting a highly sought-after opportunity to own land on the fast-developing
+                            Sarjapur-Attibele Road, a 20-acre plotted development, right next to Swift City, crafted for
+                            those who seek both peace and potential.
+
+                        </p>
+                        <p>
+                            This is your opportunity to secure a future-ready asset in a location set for rapid growth.
+                            With thoughtfully planned plots nestled in greenery, it offers the perfect setting to build
+                            not just a home, but lasting value.
+
+
+
+                        </p><p>
+                        </p><p>
+                            Every square foot promises privacy, stillness, and room to breathe, making it a smart choice
+                            for those who value both peace of mind and long-term appreciation.
+                        </p>
+
+                        <div class="overview-block">
+                            <ul style="text-align: left !important">
+                                <li>
+                                    <span> Types : </span>
+                                    <p>Plot</p>
+                                </li>
+                                <li>
+                                    <span>Price Range : </span>
+                                    <p>Starts @ ₹ 78 Lacs* Onwards </p>
+                                </li>
+                                <li>
+                                    <span>Built Up Area : </span>
+                                    <p>1200 - 1500 sq. ft.</p>
+                                </li>
+                                <li>
+                                    <span>Location : </span>
+                                    <p>Sarjapur – Attibele Road Bangalore</p>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="vtdesk">
+                            <a href="javascript:void(0)" onclick="openForm('brochure')" class="configuration-btn theme-btn" style="display: inline-flex; align-items: center; gap: 8px">
+                                <img src="images/download.svg" style="width: 24px">
+                                Request to Download Brochure
+                            </a>
+
+
+                        </div>
+                        <div class="vtmbl">
+                            <a href="javascript:void(0)" onclick="openForm('brochure')" class="configuration-btn theme-btn" style="display: inline-flex; align-items: center; gap: 8px">
+                                <img src="images/download.svg" style="width: 24px">
+                                Download Brochure
+                            </a>
+                            <img src="images/VT.svg" style="width: 48%; cursor: pointer; padding-left: 20px;display: none;" onclick="openForm('vt')">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="Downloads" class="section">
+        <div class="container configuration-detail">
+            <div class="section-title mb-80 center js-scroll fade-in-top scrolled">
+                <h2>Downloads</h2>
+            </div>
+            <div class="columns is-multiline is-vcentered js-scroll fade-in-bottom scrolled configuration-cols" style="display: flex">
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-3-widescreen configuration-col">
+                    <div class="configuration-col-inner" style="text-align: -webkit-center">
+                        <img src="images/brochure.svg" class="mainColorPng" style="width: 48px; padding-bottom: 10px">
+                        <h3 class="pbt"><b>Opportunity Document</b></h3>
+                        <!--<p class="pbt" style="margin:0px !important;"> On Request</p>-->
+                        <!--  <h3 class="pbt"><span style="font-size:15px;">Starts From </span><b> ₹ 4.43 Cr*</b></h3>-->
+
+                        <a href="javascript:void(0)" class="configuration-btn theme-btn mbldown" onclick="openForm('brochure')">
+                            Download
+                        </a>
+                    </div>
+                </div>
+
+
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-3-widescreen configuration-col">
+                    <div class="configuration-col-inner" style="text-align: -webkit-center">
+                        <img src="images/sitemap.svg" class="mainColorPng" style="width: 48px; padding-bottom: 10px">
+                        <h3 class="pbt"><b>Site Plan</b></h3>
+                        <a href="javascript:void(0)" class="configuration-btn theme-btn mbldown" onclick="openForm('siteplan')">
+                            Download
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-cost-sheet" class="section section-configuration theme-bg">
+        <div class="container configuration-detail">
+            <div class="section-title mb-80 center js-scroll fade-in-top scrolled">
+                <h2>Configurations</h2>
+            </div>
+            <div class="columns is-multiline is-vcentered js-scroll fade-in-bottom scrolled configuration-cols">
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-4-widescreen configuration-col">
+                    <div class="configuration-col-inner">
+                        <h3 class="pbt"><b>Plot</b></h3>
+                        <p class="pbt" style="margin: 0px !important">
+                            Size: 1200 sq. ft.
+                        </p>
+                        <h3 class="pbt">
+                            <span style="font-size: 15px">Price: </span><b> ₹ 78 Lacs*</b>
+                        </h3>
+                        <a href="javascript:void(0)" class="configuration-btn theme-btn" onclick="openForm('pricebreakup')">Price Breakup</a>
+                    </div>
+                </div>
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-4-widescreen configuration-col">
+                    <div class="configuration-col-inner">
+                        <h3 class="pbt"><b>Plot</b></h3>
+                        <p class="pbt" style="margin: 0px !important">
+                            Size: 1500 sq. ft.
+                        </p>
+                        <h3 class="pbt">
+                            <span style="font-size: 15px">Price: </span><b> ₹ 98 Lacs*</b>
+                        </h3>
+                        <a href="javascript:void(0)" class="configuration-btn theme-btn" onclick="openForm('pricebreakup')">Price Breakup</a>
+                    </div>
+                </div>
+                <!-- <div class="column is-12-mobile is-6-tablet is-6-desktop is-4-widescreen configuration-col">
+                    <div class="configuration-col-inner">
+                        <h3 class="pbt"><b>3 BHK +3T</b></h3>
+                        <p class="pbt" style="margin: 0px !important">
+                            Size: 1980 - 1990 sq. ft.
+                        </p>
+                        <h3 class="pbt">
+                            <span style="font-size: 15px">Price: </span><b> ₹ 1.85 Cr*</b>
+                        </h3>
+                        <a href="javascript:void(0)" class="configuration-btn theme-btn"
+                            onclick="openForm('pricebreakup')">Price Breakup</a>
+                    </div>
+                </div> -->
+            </div>
+        </div>
+    </section>
+
+    <section id="section-amenities" class="section section-amenities theme-padding">
+        <div class="section-title center js-scroll fade-in-top scrolled">
+            <h2>Amenities</h2>
+            <span class="title-tagline">A BLEND OF LUXURY AND LIFESTYLE</span>
+        </div>
+        <div class="amenities-slider">
+            <div id="amenities-slider" class="splide js-scroll fade-in-bottom scrolled splide--loop splide--ltr splide--draggable is-active" style="visibility: visible">
+                <div class="splide__track" id="amenities-slider-track">
+                    <ul class="splide__list" id="amenities-slider-list" style="transform: translateX(-3879.93px)">
+                        <li class="splide__slide splide__slide--clone" aria-hidden="true" tabindex="-1" style="margin-right: 40px; width: 606.667px">
+                            <div class="amenities-wrapper">
+                                <div class="amenities-img theme-block">
+                                    <picture class="artistic-impression">
+                                        <source srcset="amenities.html" type="image/jpg">
+                                        <img src="images/amenities%20%281%29.png" width="475" height="315" alt="amenities Image">
+                                    </picture>
+                                    <a class="theme-block-icon yBox" href="images/amenities (1).png" data-ybox-group="amenities">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <!-- <div class="amenities-text">
+                                    <span><b>Terrace Sitting: </b> Relax and unwind in an elevated
+                                        retreat with breathtaking views.</span>
+                                </div> -->
+                            </div>
+                        </li>
+                        <li class="splide__slide splide__slide--clone" aria-hidden="true" tabindex="-1" style="margin-right: 40px; width: 606.667px">
+                            <div class="amenities-wrapper">
+                                <div class="amenities-img theme-block">
+                                    <picture class="artistic-impression">
+                                        <source srcset="amenities.html" type="image/jpg">
+                                        <img src="images/amenities%20%282%29.png" width="475" height="315" alt="amenities Image">
+                                    </picture>
+                                    <a class="theme-block-icon yBox" href="images/amenities (2).png" data-ybox-group="amenities">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <!-- <div class="amenities-text">
+                                    <span><b>Banquet Hall:</b> Celebrate life’s special moments in
+                                        an elegant and spacious setting.</span>
+                                </div> -->
+                            </div>
+                        </li>
+                        <li class="splide__slide splide__slide--clone" aria-hidden="true" tabindex="-1" style="margin-right: 40px; width: 606.667px">
+                            <div class="amenities-wrapper">
+                                <div class="amenities-img theme-block">
+                                    <picture class="actual-image">
+                                        <source srcset="amenities.html" type="image/jpg">
+                                        <img src="images/amenities%20%283%29.png" width="475" height="315" alt="amenities Image">
+                                    </picture>
+                                    <a class="theme-block-icon yBox" href="images/amenities (3).png" data-ybox-group="amenities">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <!-- <div class="amenities-text">
+                                    <span><b>Cafe:</b> Savor delightful flavors and refreshing
+                                        brews in a cozy ambiance.</span>
+                                </div> -->
+                            </div>
+                        </li>
+
+                        <li class="splide__slide splide__slide--clone" style="margin-right: 40px; width: 606.667px">
+                            <div class="amenities-wrapper">
+                                <div class="amenities-img theme-block">
+                                    <picture class="actual-image">
+                                        <source srcset="amenities.html" type="image/jpg">
+                                        <img src="images/amenities%20%284%29.png" width="475" height="315" alt="amenities Image">
+                                    </picture>
+                                    <a class="theme-block-icon yBox" href="images/amenities (4).png" data-ybox-group="amenities">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <!-- <div class="amenities-text">
+                                    <span><b>Supermarket:</b> Experience everyday convenience with
+                                        essentials just steps away.</span>
+                                </div> -->
+                            </div>
+                        </li>
+
+                        <li class="splide__slide splide__slide--clone" style="margin-right: 40px; width: 606.667px">
+                            <div class="amenities-wrapper">
+                                <div class="amenities-img theme-block">
+                                    <picture class="actual-image">
+                                        <source srcset="amenities.html" type="image/jpg">
+                                        <img src="images/amenities%20%285%29.png" width="475" height="315" alt="amenities Image">
+                                    </picture>
+                                    <a class="theme-block-icon yBox" href="images/amenities (5).png" data-ybox-group="amenities">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <!-- <div class="amenities-text">
+                                    <span><b>Yoga Lawn:</b> Rejuvenate your mind, body, and soul in
+                                        a peaceful green haven.</span>
+                                </div> -->
+                            </div>
+                        </li>
+
+                        <li class="splide__slide splide__slide--clone" style="margin-right: 40px; width: 606.667px">
+                            <div class="amenities-wrapper">
+                                <div class="amenities-img theme-block">
+                                    <picture class="actual-image">
+                                        <source srcset="amenities.html" type="image/jpg">
+                                        <img src="images/amenities%20%286%29.png" width="475" height="315" alt="amenities Image">
+                                    </picture>
+                                    <a class="theme-block-icon yBox" href="images/amenities (6).png" data-ybox-group="amenities">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <!-- <div class="amenities-text">
+                                    <span><b>Swimming Pool: </b>Dive into luxury and serenity with
+                                        a refreshing aquatic escape.</span>
+                                </div> -->
+                            </div>
+                        </li>
+
+                        <li class="splide__slide splide__slide--clone" style="margin-right: 40px; width: 606.667px">
+                            <div class="amenities-wrapper">
+                                <div class="amenities-img theme-block">
+                                    <picture class="actual-image">
+                                        <source srcset="amenities.html" type="image/jpg">
+                                        <img src="images/amenities%20%287%29.png" width="475" height="315" alt="amenities Image">
+                                    </picture>
+                                    <a class="theme-block-icon yBox" href="images/amenities (7).png" data-ybox-group="amenities">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                            <line x1="12" y1="5" x2="12" y2="19"></line>
+                                            <line x1="5" y1="12" x2="19" y2="12"></line>
+                                        </svg>
+                                    </a>
+                                </div>
+                                <!-- <div class="amenities-text">
+                                    <span><b>Club House:</b> Your Gateway to Relaxation,
+                                        Socializing, and More</span>
+                                </div> -->
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+                <div class="splide__arrows arrow-bottom">
+                    <button class="splide__arrow splide__arrow--prev" type="button" aria-controls="amenities-slider-track" aria-label="Go to last slide">
+                        <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1.6 1.19995L6.4 5.99995L1.6 10.8" stroke="#80419C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                    <button class="splide__arrow splide__arrow--next" type="button" aria-controls="amenities-slider-track" aria-label="Next slide">
+                        <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M1.6 1.19995L6.4 5.99995L1.6 10.8" stroke="#80419C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- start section one -->
+    <section id="section-amenities" class="section section-overview">
+        <div class="container overview-detail">
+            <div class="section-title center js-scroll fade-in-top scrolled">
+                <h2>The Future of South-East Bengaluru</h2>
+
+            </div>
+            <div class="columns is-mobile is-multiline is-vcentered overview-cols">
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen js-scroll fade-in-right scrolled overview-col" id="downloadbrochure">
+                    <div class="section-title">
+                        <h3 style="color:#7e6e50;margin-bottom: 10px;font-weight: bold;"> SWIFT City Sarjapura Road –
+                            The Next Tech & Lifestyle Destination</h3>
+                    </div>
+
+                    <div class="overview-desc-inner dark" style="text-align: justify;margin: 20px 0;">
+                        <p style="color:#000">
+                            Big things are happening near Sarjapur. The Karnataka Government has announced SWIFT City –
+                            focused on five verticals that define a new-age urban economy: Start-ups, Workspaces,
+                            Innovation, Finance, and Technology at its core. SWIFT City is poised to become a
+                            game-changer for the area.
+                        </p>
+                    </div>
+                    <div class="columns">
+                        <div class="column is-12-mobile is-12-tablet is-12-desktop is-12-widescreen">
+                            <h5 class=""><span><b>What is SWIFT?</b></span></h5>
+                            <ul>
+                                <li>S – Start-ups</li>
+                                <li>W – Workspaces</li>
+                                <li>I – Innovation</li>
+                                <li>F – Finance</li>
+                                <li>T – Technology</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="columns">
+                        <div class="column is-12-mobile is-12-tablet is-12-desktop is-12-widescreen">
+                            <h5> <span><b>Why it matters?</b></span></h5>
+                            <ul style="margin-top: 10px;padding: 15px;list-style: disclosure-closed;">
+                                <li style="list-style: disclosure-closed;">₹79,676 Cr worth of ESDM investments approved
+                                    in Karnataka in the last 5 years</li>
+                                <li style="list-style: disclosure-closed;">80% of that investment has gone into
+                                    Bengaluru</li>
+                                <li style="list-style: disclosure-closed;">ITPL & Manyata Tech Park enjoy ~30%
+                                    savings in rentals vs Central Business Districts</li>
+                                <li style="list-style: disclosure-closed;">SWIFT City is located in Bengaluru’s
+                                    highest-growth corridor</li>
+                                <li style="list-style: disclosure-closed;">Sarjapur Road has evolved from a quiet suburb
+                                    into a major hub for tech, residential, and infrastructure development</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen js-scroll fade-in-left scrolled overview-col">
+                    <div class="overview-img">
+                        <picture class="artistic-impression">
+                            <source srcset="images/sec01.webp" type="image/webp">
+                            <source srcset="images/sec01.webp" type="image/webp">
+                            <img src="images/sec01.webp" width="431" height="575" alt="Overview Images" class="sec-img">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end section one -->
+    <!-- start section two -->
+    <section id="section-amenities" class="section section-overview" style="display: none;">
+        <div class="container overview-detail">
+            <div class="section-title center js-scroll fade-in-top scrolled">
+                <h2>A Tale of Two Tech Hubs</h2>
+
+            </div>
+            <div class="columns is-mobile is-multiline is-vcentered overview-cols">
+
+
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen js-scroll fade-in-left scrolled overview-col">
+                    <div class="overview-img">
+                        <picture class="artistic-impression">
+                            <source srcset="images/tale.webp" type="image/png">
+                            <source srcset="images/tale.webp" type="image/png">
+                            <img src="images/tale.webp" width="431" height="575" class="sec-img-second" alt="Overview Images">
+                        </picture>
+                    </div>
+                </div>
+
+
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen js-scroll fade-in-right scrolled overview-col" id="downloadbrochure">
+                    <div class="section-title">
+                        <h3 style="color:#7e6e50;margin-bottom: 10px;font-weight: bold;">SWIFT City Sarjapura Road vs.
+                            Electronic City</h3>
+                        <p>Electronic City: From Humble Beginnings to a Global Tech Powerhouse</p>
+                    </div>
+
+                    <div class="overview-desc-inner dark" style="text-align: justify;margin: 20px 0;">
+                        <p>
+                            When Electronic City was first envisioned in the 1970s and 80s, it was a modest industrial
+                            park with few takers. Over the years, however, it evolved into one of India’s most
+                            prestigious IT corridors — a magnet for global corporations and a catalyst for rapid urban
+                            transformation.
+                        </p>
+                    </div>
+                    <div class="columns">
+                        <div class="column is-12-mobile is-12-tablet is-12-desktop is-12-widescreen">
+
+
+                            <h3 class="" style="color:#7e6e50;margin-bottom: 20px;"><span><b>Highlights of Electronic
+                                        City:</b></span></h3>
+                            <div class="columns">
+                                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen">
+                                    <p><b> Employment Epicenter</b></p>
+                                    <p>Hosting over 200 IT/ITES companies — Infosys, Wipro, Siemens, HP, and more —
+                                        Electronic
+                                        City became synonymous with career opportunities.</p>
+                                </div>
+                                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen">
+                                    <p><b> Real Estate Revolution</b></p>
+                                    <p>Land values soared as tech parks, apartment complexes, and commercial hubs
+                                        transformed
+                                        the skyline</p>
+                                </div>
+                            </div>
+                            <div class="columns">
+                                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen">
+                                    <p><b> Infrastructure Overdrive</b></p>
+                                    <p>The elevated expressway, NICE Ring Road, and upcoming metro line revolutionized
+                                        connectivity, turning commute time from a concern to a convenience.</p>
+                                </div>
+                                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen">
+                                    <p><b> Lifestyle Evolution</b></p>
+                                    <p>Top-notch schools, hospitals, malls, and recreational hubs shot up, creating a
+                                        complete
+                                        ecosystem where professionals and their families thrive.</p>
+                                </div>
+
+                            </div>
+
+
+
+
+
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- end section two -->
+
+    <!-- start section fout -->
+    <section id="section-amenities" class="section section-overview">
+        <div class="container overview-detail">
+            <div class="section-title center js-scroll fade-in-top scrolled">
+                <h2>SWIFT City Sarjapura Road – The Next Tech & Lifestyle Destination</h2>
+
+            </div>
+            <div class="columns is-mobile is-multiline is-vcentered overview-cols">
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen js-scroll fade-in-right scrolled overview-col" id="downloadbrochure">
+                    <div class="section-title">
+                        <h2> </h2>
+                    </div>
+
+                    <div class="overview-desc-inner dark" style="text-align: justify;margin: 20px ;">
+                        <p>
+                            Today, history is poised to repeat itself — but this time, on Sarjapura Road. SWIFT City is
+                            the new canvas where Bengaluru’s next growth story is being painted.
+                        </p>
+                        <h3 style="color:#7e6e50;margin-bottom: 20px;"><b>What makes SWIFT City a game-changer?</b></h3>
+
+                        <p style="margin-bottom: 10px;"><b>Corporate Growth Engine</b></p>
+                        <p style="margin-bottom: 10px;"> Prime location on Sarjapura Road, with easy access to ORR,
+                            Whitefield & Electronic City</p>
+                        <p style="margin-bottom: 10px;"> Presence of major IT giants and emerging startups</p>
+                        <p style="margin-bottom: 10px;"> Operational tech parks like Wipro SEZ, Infosys & Schneider
+                            Electric</p>
+
+                        <p style="margin-bottom: 10px;"><b>Connectivity Redefined</b></p>
+                        <p style="margin-bottom: 10px;"> Upcoming Metro Phase-3 along Sarjapura Road for faster commute
+                        </p>
+                        <p style="margin-bottom: 10px;"> Peripheral Ring Road to enhance airport access and eastern
+                            traffic flow</p>
+                        <p style="margin-bottom: 10px;"> Direct arterial road links to Whitefield, Marathahalli,
+                            Bellandur & Electronic City</p>
+
+                        <p style="margin-bottom: 10px;"><b>Residential & Lifestyle Renaissance</b></p>
+                        <p style="margin-bottom: 10px;"> Development of mixed-use commercial and integrated townships
+                        </p>
+                        <p style="margin-bottom: 10px;"> Expanding premium housing towards Sarjapur</p>
+                        <p style="margin-bottom: 10px;"> Wide walkable pavements, cycling tracks & pedestrian pathways
+                        </p>
+
+                        <p style="margin-bottom: 10px;"><b>Future-Ready Infrastructure</b></p>
+                        <p style="margin-bottom: 10px;"> Wide range of housing options with strong ROI potential</p>
+                        <p style="margin-bottom: 10px;"> Proximity to leading schools like International, Oakridge, DPS,
+                            Greenwood High</p>
+                        <p style="margin-bottom: 10px;"> Access to top hospitals: Columbia Asia, Narayana
+                            Multi-speciality, Motherhood</p>
+                        <p style="margin-bottom: 10px;"> Thriving social & infrastructure malls, civic fine dining &
+                            entertainment hubs</p>
+
+
+
+                    </div>
+
+
+                </div>
+                <div class="column is-12-mobile is-6-tablet is-6-desktop is-6-widescreen js-scroll fade-in-left scrolled overview-col">
+                    <div class="overview-img">
+                        <picture class="artistic-impression">
+                            <source srcset="images/future.webp" type="image/webp">
+                            <source srcset="images/future.webp" type="image/webp">
+                            <img src="images/future.webp" width="431" height="575" alt="Overview Images" class="sec-img-last">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- end section four -->
+    <!-- start section three -->
+    <section id="section-amenities" class="section section-overview">
+        <div class="container overview-detail">
+            <div class="section-title center js-scroll fade-in-top scrolled">
+                <h2>What Gives SWIFT City the Upper Hand?</h2>
+
+            </div>
+            <div class="columns is-mobile is-multiline is-vcentered overview-cols">
+
+                <!-- <div class="column is-12-mobile is-12-tablet is-12-desktop is-12-widescreen js-scroll fade-in-right scrolled overview-col"
+                    id="downloadbrochure">
+                    <div class="section-title">
+                        <h2
+                            style="color:#7e6e50;margin-bottom: 10px;font-weight: bold;text-align: center !important;font-size: 20px;">
+                            Table: Comparative Overview
+                        </h2>
+
+                    </div>
+
+
+                    <div class="columns">
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+                            <h3 class="" style="color:#000;margin-bottom: 20px;"><span><b>Parameters</b></span></h3>
+
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+                            <h3 class="" style="color:#000;margin-bottom: 20px;"><span><b>Electronic City</b></span>
+                            </h3>
+
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+                            <h3 class="" style="color:#000;margin-bottom: 20px;"><span><b>ITPL Whitefield</b></span>
+                            </h3>
+
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+                            <h3 class="" style="color:#000;margin-bottom: 20px;"><span><b>SWIFT City Sarjapura
+                                        Road</b></span></h3>
+
+                        </div>
+
+                    </div>
+
+                    <div class="columns">
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p><b>Tech Presence</b></p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> IT services-led setup with large campuses of Infosys, Wipro, HCL, Tech Mahindra,
+                                    etc.</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> IT & ITES, R&D-led setup with tech parks and global companies like Dell, Capgemini,
+                                    TCS</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Big setup of IT campuses including Infosys, Schneider Electric & IT & ITES</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="columns">
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p><b>Connectivity</b></p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Elevated Expressway, NICE Road, Metro Phase 2</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> ORR, Metro Phase-2</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Metro Phase-3, Peripheral Ring Road, ORR, Airport access</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="columns">
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p><b>Residential Options</b></p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Affordable to mid-income apartments</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> High-rise luxury housing</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Large VILLA layouts, Premium apartment enclaves, Integrated townships</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="columns">
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p><b>Social Infrastructure</b></p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Good, but patchy in some pockets</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Good schools, malls, hospitals within 5km radius</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Top international schools, hospitals, shopping malls within 3km radius</p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="columns">
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p><b>Planning & Sustainability</b></p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Moderate (some congestion)</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Denser layout and mixed land use</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Modern, sustainable layout with wide roads, cycling tracks, walkable infrastructure
+                                </p>
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="columns">
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p><b>ROI (Real Estate)</b></p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> There is not much scope for appreciation due to already peaked prices</p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Well connected to CBD, prices already saturated </p>
+                            </div>
+                        </div>
+                        <div class="column is-12-mobile is-3-tablet is-3-desktop is-3-widescreen">
+
+                            <div class="">
+                                <p> Most promising real estate destination with projected 2x appreciation due to Metro
+                                    Phase 3, PRR, and STRR </p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+
+                </div> -->
+
+                <style>
+                    .responsive-table {
+                        width: 100%;
+                        overflow-x: auto;
+                    }
+
+                    table {
+                        width: 100%;
+                        border-collapse: collapse;
+                        min-width: 600px;
+                        /* enables scroll on small screens */
+                    }
+
+                    th,
+                    td {
+                        border: 1px solid #ccc;
+                        padding: 12px;
+                        text-align: left;
+                        vertical-align: middle;
+                    }
+
+                    th {
+                        background-color: #7e6e50;
+                        color: #fff;
+                        white-space: nowrap;
+                    }
+
+                    @media screen and (max-width: 600px) {
+
+                        th,
+                        td {
+                            font-size: 14px;
+                            padding: 8px;
+                        }
+                    }
+                </style>
+                <h3 style="color:#7e6e50;margin-bottom: 20px;text-align: center;"><b>Comparative Overview</b>
+                </h3>
+                <div class="responsive-table">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Parameters</th>
+                                <th>Electronic City</th>
+                                <th>ITPL Whitefield</th>
+                                <th>SWIFT City Sarjapura Road</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th>Tech Presence</th>
+                                <td>IT services-led setup with large campuses of Infosys, Wipro, HCL, Tech Mahindra,
+                                    etc.</td>
+                                <td>IT & ITES, R&D-led setup with tech parks and global companies like Dell, Capgemini,
+                                    TCS</td>
+                                <td>Big setup of IT campuses including Infosys, Schneider Electric & IT & ITES</td>
+                            </tr>
+                            <tr>
+                                <th>Connectivity</th>
+                                <td>Elevated Expressway, NICE Road, Metro Phase 2</td>
+                                <td>ORR, Metro Phase-2</td>
+                                <td>Metro Phase-3, Peripheral Ring Road, ORR, Airport access</td>
+                            </tr>
+                            <tr>
+                                <th>Residential Options</th>
+                                <td>Affordable to mid-income apartments</td>
+                                <td>High-rise luxury housing</td>
+                                <td>Large VILLA layouts, Premium apartment enclaves, Integrated townships</td>
+                            </tr>
+                            <tr>
+                                <th>Social Infrastructure</th>
+                                <td>Good, but patchy in some pockets</td>
+                                <td>Good schools, malls, hospitals within 5km radius</td>
+                                <td>Top international schools, hospitals, shopping malls within 3km radius</td>
+                            </tr>
+                            <tr>
+                                <th>Planning & Sustainability</th>
+                                <td>Moderate (some congestion)</td>
+                                <td>Denser layout and mixed land use</td>
+                                <td>Modern, sustainable layout with wide roads, cycling tracks, walkable infrastructure
+                                </td>
+                            </tr>
+                            <tr>
+                                <th>ROI (Real Estate)</th>
+                                <td>There is not much scope for appreciation due to already peaked prices</td>
+                                <td>Well connected to CBD, prices already saturated</td>
+                                <td>Most promising real estate destination with projected 2x appreciation due to Metro
+                                    Phase 3, PRR, and STRR</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    <!-- end section three -->
+    <section id="section-floorplans" class="section theme-padding theme-bg section-floorplans">
+        <div class="floorplans-details">
+            <div class="section-title center js-scroll fade-in-top scrolled">
+                <h2>Plans</h2>
+            </div>
+            <div class="floorplans-tabs">
+                <div class="tab-details js-scroll fade-in-bottom scrolled">
+                    <div class="tab-list">
+                        <li class="tab is-active" onclick="openTab(event,'tab1')">
+                            <a>Master Plan</a>
+                        </li>
+
+                    </div>
+                    <span class="title-tagline center"><b>Codename You </b> Where limitless living meets comfort,
+                        luxury, and a
+                        community designed for you.</span>
+                    <div class="tab-content">
+                        <div id="tab1" class="content-tab" style="display: block">
+                            <div class="theme-block master theme-img-animation js-scroll fade-in-bottom scrolled">
+                                <picture>
+                                    <source srcset="images/banner_1.png" type="image/webp">
+                                    <source srcset="images/banner_1.png" type="image/jpeg">
+                                    <img src="images/banner_1.png" width="485" height="325" alt="Master Layout">
+                                </picture>
+                                <a href="javascript:void(0)" class="plan-inquire-btn plan-btn theme-btn" onclick="openForm('masterplan')">Enquire Now</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-overview" class="section section-overview">
+        <div class="container overview-detail">
+            <div class="columns is-mobile is-multiline is-vcentered overview-cols">
+                <div class="column is-12-mobile is-7-tablet is-7-desktop is-7-widescreen js-scroll fade-in-right scrolled overview-col" id="downloadbrochure">
+                    <div class="section-title">
+                        <h1>Project Highlights</h1>
+                    </div>
+                    <style>
+                        .overview-desc-inner.dark .project-ul li {
+                            list-style-type: none;
+                            margin-bottom: 20px;
+                        }
+                    </style>
+                    <div class="overview-desc-inner dark" style="text-align: justify">
+                        <ul class="project-ul" style="text-align: left !important">
+
+                            <li>✅ 20 Acres expansive branded plotted development</li>
+                            <li>✅ 15 mins from the Sarjapura Metro station</li>
+                            <li>✅ 10 mins from Hosur Highway (Ecity)</li>
+                            <li>✅ Adjacent to upcoming 1500 Acres of SWIFT CITY</li>
+                            <li>✅ Over 700 acres of land already acquired by KIADB</li>
+                            <li>✅ 40+ Outdoor lifestyle amenities</li>
+                            <li>✅ 12000+ sqft club with infinity pool and indoor amenities</li>
+                            <li>✅ Around premium 300 plots with future expansion<!--EndFragment--></li>
+
+                        </ul>
+                    </div>
+                </div>
+                <div class="column is-12-mobile is-4-tablet is-4-desktop is-4-widescreen js-scroll fade-in-left scrolled overview-col">
+                    <div class="overview-img">
+                        <picture class="artistic-impression">
+                            <source srcset="images/side.png" type="image/png">
+                            <source srcset="images/side.png" type="image/png">
+                            <img src="images/side.png" width="431" height="575" alt="Overview Images">
+                        </picture>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-connectivity" class="section section-connectivity  pl-0 pb-0">
+        <div class="section-title center js-scroll fade-in-top scrolled" id="directions">
+            <h2>Connectivity</h2>
+            <span class="title-tagline">A well connected life where productivity meets peace.</span>
+        </div>
+
+        <div class="container" id="">
+
+            <img src="images/location.jpg" style="width: 100%;height: 100%; object-fit: cover;object-position: center;;margin-bottom:30px" class="laptopimg" alt="Banner">
+            <img src="images/MAP-MOBILE.webp" style="width: 100%;height: 100%; object-fit: cover;object-position: center;;margin-bottom:30px" class="mobileimg" alt="Banner">
+        </div>
+        <div class="connectivity-detail">
+            <div class="columns is-multiline is-vcentered connectivity-cols theme-padding">
+                <div class="column is-12-mobile is-12-tablet is-5-desktop is-5-widescreen js-scroll fade-in-left scrolled connectivity-col">
+                    <div class="connectivity-img">
+                        <iframe style="margin: 25px 0;" src="https://www.google.com/maps/embed?pb=!1m13!1m8!1m3!1d1138.5623529877055!2d77.7737223!3d12.8034363!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zMTLCsDQ4JzEyLjQiTiA3N8KwNDYnMjcuNyJF!5e1!3m2!1sen!2sin!4v1753247085075!5m2!1sen!2sin" width="100%" height="520" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+                <div class="column is-12-mobile is-12-tablet is-7-desktop is-7-widescreen js-scroll fade-in-right scrolled connectivity-col">
+                    <div class="connectivity-col-inner">
+                        <div class="columns is-mobile is-multiline is-vcentered distance-cols">
+                            <div class="column is-6-mobile is-6-tablet is-6-desktop is-6-widescreen distance-col">
+                                <div class="distance-col-inner">
+                                    <picture>
+                                        <img src="images/connectivity.svg" class="mainColorPng" width="50" height="50" alt="Schools Icon">
+                                    </picture>
+                                    <span style="text-transform: uppercase"><b>Schools</b></span>
+                                    <ul style="list-style-type: circle; font-size: 14px; line-height: 24px;">
+                                        <li>▪ Harvest International School</li>
+                                        <li>▪ Delhi Public School (DPS)</li>
+                                        <li>▪ Greenwood High International School</li>
+                                        <li>▪ Oakridge International School</li>
+                                        <li>▪ Azim Premji University</li>
+                                        <li>▪ Indus International School</li>
+                                        <li>▪ St Philomena's English School</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="column is-6-mobile is-6-tablet is-6-desktop is-6-widescreen distance-col">
+                                <div class="distance-col-inner">
+                                    <picture>
+                                        <img src="images/connectivity.svg" class="mainColorPng" width="50" height="50" alt="Hospitals Icon">
+                                    </picture>
+                                    <span style="text-transform: uppercase"><b>Hospitals</b></span>
+                                    <ul style="list-style-type: circle; font-size: 14px; line-height: 24px;">
+                                        <li>▪ Motherhood Hospital</li>
+                                        <li>▪ Cloudnine Hospital</li>
+                                        <li>▪ Manipal Hospital</li>
+                                        <li>▪ Belenus Champion Hospital</li>
+                                        <li>▪ Sri Venkateshwara Hospital</li>
+                                        <li>▪ Kalppa Virusha Hospital</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="column is-6-mobile is-6-tablet is-6-desktop is-6-widescreen distance-col">
+                                <div class="distance-col-inner">
+                                    <picture>
+                                        <img src="images/connectivity.svg" class="mainColorPng" width="50" height="50" alt="Malls Icon">
+                                    </picture>
+                                    <span style="text-transform: uppercase"><b>Offices</b></span>
+                                    <ul style="list-style-type: circle; font-size: 14px; line-height: 24px;">
+                                        <li>▪ Infosys Headquarters</li>
+                                        <li>▪ Wipro SEZ</li>
+                                        <li>▪ ITPL</li>
+                                        <li>▪ Schneider Electric</li>
+                                        <li>▪ Attibele Industrial Area</li>
+                                    </ul>
+                                </div>
+                            </div>
+
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-gallery" class="section section-gallery">
+        <div class="gallery-detail">
+            <div class="section-title mb-60 center js-scroll fade-in-top scrolled">
+                <h2>Gallery</h2>
+            </div>
+            <div class="gallery-slider js-scroll fade-in-bottom scrolled">
+                <div id="gallery-slider" class="splide js-scroll fade-in-bottom scrolled splide--loop splide--ltr splide--draggable is-active" style="visibility: visible">
+                    <div class="splide__track" id="gallery-slider-track" style="padding-left: 230px; padding-right: 230px">
+                        <ul class="splide__list" id="gallery-slider-list" style="transform: translateX(-2730px)">
+
+                            <li class="splide__slide splide__slide--clone" aria-hidden="true" tabindex="-1" style="margin-right: 120px; width: 660px">
+                                <div class="gallery-wrapper">
+                                    <div class="gallery-img theme-block">
+                                        <picture class="actual-lobby-image">
+                                            <source srcset="gallery.html" type="image/jpg">
+                                            <img src="images/gallery%20%282%29.png" width="660" height="440" alt="Gallery Image">
+                                        </picture>
+                                        <a class="theme-block-icon yBox" href="images/gallery (2).png" data-ybox-group="gallery">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide is-active is-visible" id="gallery-slider-slide01" aria-hidden="false" tabindex="0" style="margin-right: 120px; width: 660px">
+                                <div class="gallery-wrapper">
+                                    <div class="gallery-img theme-block">
+                                        <picture class="actual-image">
+                                            <source srcset="gallery.html" type="image/jpg">
+                                            <img src="images/gallery%20%283%29.png" width="660" height="440" alt="Gallery Image">
+                                        </picture>
+                                        <a class="theme-block-icon yBox" href="images/gallery (3).png" data-ybox-group="gallery">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide" id="gallery-slider-slide02" style="margin-right: 120px; width: 660px">
+                                <div class="gallery-wrapper">
+                                    <div class="gallery-img theme-block">
+                                        <picture class="actual-image">
+                                            <source srcset="gallery.html" type="image/jpg">
+                                            <img src="images/gallery%20%284%29.png" width="660" height="440" alt="Gallery Image">
+                                        </picture>
+                                        <a class="theme-block-icon yBox" href="images/gallery (4).png" data-ybox-group="gallery">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide" id="gallery-slider-slide03" style="margin-right: 120px; width: 660px">
+                                <div class="gallery-wrapper">
+                                    <div class="gallery-img theme-block">
+                                        <picture class="actual-image">
+                                            <source srcset="gallery.html" type="image/jpg">
+                                            <img src="images/gallery%20%285%29.png" width="660" height="440" alt="Gallery Image">
+                                        </picture>
+                                        <a class="theme-block-icon yBox" href="images/gallery (5).png" data-ybox-group="gallery">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </li>
+                            <li class="splide__slide" id="gallery-slider-slide04" style="margin-right: 120px; width: 660px">
+                                <div class="gallery-wrapper">
+                                    <div class="gallery-img theme-block">
+                                        <picture class="actual-flat-image">
+                                            <source srcset="gallery.html" type="image/jpg">
+                                            <img src="images/gallery%20%286%29.png" width="660" height="440" alt="Gallery Image">
+                                        </picture>
+                                        <a class="theme-block-icon yBox" href="images/gallery (6).png" data-ybox-group="gallery">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-plus">
+                                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                                            </svg>
+                                        </a>
+                                    </div>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="splide__arrows arrow-bottom">
+                        <button class="splide__arrow splide__arrow--prev" type="button" aria-controls="gallery-slider-track" aria-label="Go to last slide">
+                            <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1.6 1.19995L6.4 5.99995L1.6 10.8" stroke="#80419C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </button>
+                        <button class="splide__arrow splide__arrow--next" type="button" aria-controls="gallery-slider-track" aria-label="Next slide">
+                            <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M1.6 1.19995L6.4 5.99995L1.6 10.8" stroke="#80419C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="section-about-developer" class="section-about-developer pt-0">
+        <div class="container about-developer-detail">
+            <div class="section-title mb-30 center js-scroll fade-in-top scrolled">
+                <h2>About Abhee Ventures</h2>
+            </div>
+            <div class="about-developer-inner center js-scroll fade-in-bottom scrolled">
+                <div class="developer-logo"></div>
+                <!-- <span class="title-tagline">The dream weavers who wove Persia into our reality.</span> -->
+                <div class=" dark">
+                    <p style="text-align: justify;">
+                        At Abhee Ventures, we believe a home is more than just a structure, it's where life unfolds,
+                        where dreams grow, and where memories are made. Since 2009, we’ve dedicated ourselves to
+                        building homes that reflect the aspirations of modern families. Our passion lies in designing
+                        spaces that are not only aesthetically pleasing but also deeply functional and enduring. With a
+                        perfect blend of forward-thinking design and meticulous craftsmanship, each of our projects from
+                        cozy apartments to luxurious villas is built to stand the test of time.</p>
+                    <p>Because at Abhee Ventures, we don’t just build for today,<em> we build for generations.</em></p>
+                </div>
+            </div>
+        </div>
+        <div class="about-left-element">
+            <picture>
+                <img src="images/about-right-element.svg" width="130" height="260" alt="Element">
+            </picture>
+        </div>
+        <div class="about-right-element">
+            <picture>
+                <img src="images/about-left-element.svg" width="130" height="260" alt="Element">
+            </picture>
+        </div>
+    </section>
+
+    <section id="section-overview" class="section section-overview">
+        <div class="container overview-detail">
+            <div class="section-title mb-30 center js-scroll fade-in-top scrolled">
+                <h2>Reach Out</h2>
+            </div>
+            <div class="columns is-mobile is-multiline is-vcentered overview-cols">
+                <div class="column is-12-mobile is-4-tablet is-4-desktop is-4-widescreen js-scroll fade-in-right scrolled overview-col" id="downloadbrochure">
+                    <div class="section-title">
+                        <h1>
+                            welcome to <br> Codename You
+                        </h1>
+                    </div>
+                    <style>
+                        .overview-desc-inner.dark .project-ul li {
+                            list-style-type: none;
+                            margin-bottom: 30px;
+                        }
+                    </style>
+                    <div class="overview-desc-inner dark" style="text-align: justify">
+                        <div class="m-center" style="text-align: left !important;padding:15px 0;">
+                            <h3 style="color:#7e6e50;margin-bottom: 8px;" class="m-center">Address</h3>
+                            <p class="m-center">Situated on the fast-developing Sarjapur–Attibele Road, adjacent to
+                                SWIFT City, with excellent access to Sarjapur Road, ORR, NH44 & NH48, a
+                                future-ready address in South-East Bengaluru.</p>
+                            <h3 style="color:#7e6e50;margin-bottom: 8px;" class="m-center">Contact Us</h3>
+                            <a href="tel:+919071003079" class="m-center">9071003079</a>
+                            <img src="images/logo.svg" class="m-center-img" style="width: 150px; height: 150px !important;margin: 25px 0;">
+                        </div>
+                    </div>
+                </div>
+                <div class="column is-12-mobile is-5-tablet is-5-desktop is-5-widescreen js-scroll fade-in-left scrolled overview-col">
+                    <div class="footer-form" style="padding: 15px !important;">
+                        <form action="#" method="post" autocomplete="off" id="leadFormlast">
+
+                            <h3 id="leadmodaltitle" class="modal-title">Enquire Now</h3>
+                            <div class="row-form" id="leadFormlast-note"></div>
+                            <div class="row-form">
+                                <div class="col-form">
+                                    <input type="text" class="sm1-form-control custom-phone-control" name="name" id="name" placeholder="Name*" minlength="1" maxlength="100" required="">
+                                </div>
+                                <div class="col-form">
+                                    <input type="number" class="sm1-form-control custom-phone-control" name="phone" placeholder="Mobile number*" required="">
+                                </div>
+                                <div class="col-form">
+                                    <input type="email" class="sm1-form-control custom-phone-control" name="email" placeholder="Email*" required="">
+                                </div>
+                                <div class="col-form">
+                                    <textarea name="message" class="sm1-form-control custom-phone-control" placeholder="Message" rows="5" required=""></textarea>
+
+                                </div>
+
+                                <div class="col-md-12 text-center center mt-5">
+                                    <!-- <span class="captchaError" style="color: red; display: none; font-size: 0.9rem;">Incorrect answer. Please try again.</span> -->
+                                    <button class="text-center submitBtn  theme-btn" style="background: #7e6e50;color:#fff" type="submit" name="submit" id="leadFormlast-btn">
+                                        Submit
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="section footer " id="footer" style="padding: 40px 0 0px !important">
+        <div class="copyright-bar">
+            <div class="" style="padding:0px 15px !important">
+                <div class="disclaimer-text m-center container">
+                    <p class="mt-4">
+                        <strong>Disclaimer:</strong> The content is for information
+                        purposes only and does not constitute an offer to avail of any
+                        service. Prices mentioned are subject to change without notice and
+                        properties mentioned are subject to availability. Images for
+                        representation purposes only.
+                    </p>
+                    <p>
+                        This is the official website of authorized marketing partner. We
+                        may share data with RERA registered brokers/companies for further
+                        processing. We may also send updates to the mobile number/email id
+                        registered with us. All Rights Reserved.
+                    </p>
+                    <p style="text-align: center; border-top:1px solid #dedede;padding-top:20px"> Copyright © Abhee
+                        Ventures. All rights reserved.</p>
+                    <!-- Footer Section -->
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <button class="scrollToTopBtn" id="back2top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-chevron-up">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <script src="js/jquery-3.6.0.min.js"></script>
+    <script src="js/common.js"></script>
+    <!-- Include Swiper JS -->
+    <script src="js/swiper-bundle.min.js"></script>
+    <link media="print" onload="this.media='all'" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        var swiper = new Swiper(".banner-slider", {
+            loop: true,
+            autoplay: {
+                delay: 3000,
+                disableOnInteraction: false,
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true,
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+        });
+    </script>
+
+    <script>
+        new Splide("#amenities-slider", {
+            gap: "40px",
+            type: "loop",
+            autoplay: "true",
+            interval: "5000",
+            speed: "1000",
+            perPage: 3,
+            pagination: false,
+            breakpoints: {
+                1216: {
+                    gap: "20px",
+                },
+                1024: {
+                    perPage: 2,
+                },
+                768: {
+                    perPage: 1,
+                },
+            },
+        }).mount();
+
+        new Splide("#gallery-slider", {
+            gap: "120px",
+            type: "loop",
+            autoplay: "true",
+            interval: "5000",
+            speed: "1000",
+            focus: "center",
+            perPage: 2,
+            pagination: false,
+            padding: {
+                right: "230px",
+                left: "230px",
+            },
+            breakpoints: {
+                1408: {
+                    gap: "100px",
+                    padding: {
+                        right: "130px",
+                        left: "130px",
+                    },
+                },
+                1216: {
+                    gap: "90px",
+                    padding: {
+                        right: "80px",
+                        left: "80px",
+                    },
+                },
+                1024: {
+                    gap: "70px",
+                    padding: {
+                        right: "60px",
+                        left: "60px",
+                    },
+                },
+                768: {
+                    gap: "20px",
+                    padding: {
+                        right: "unset",
+                        left: "unset",
+                    },
+                    perPage: 1,
+                },
+            },
+        }).mount();
+
+        new Splide("#floorplans-slider", {
+            gap: "20px",
+            type: "splide",
+            autoplay: "true",
+            interval: "5000",
+            speed: "1000",
+            perMove: 1,
+            perPage: 3,
+            pagination: false,
+            breakpoints: {
+                1024: {
+                    perPage: 2,
+                },
+                768: {
+                    perPage: 1,
+                },
+            },
+        }).mount();
+
+        function openTab(evt, tabName) {
+            var i, x, tablinks;
+            x = document.getElementsByClassName("content-tab");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            tablinks = document.getElementsByClassName("tab");
+            for (i = 0; i < x.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(
+                    " is-active",
+                    ""
+                );
+            }
+            document.getElementById(tabName).style.display = "block";
+            evt.currentTarget.className += " is-active";
+
+            new Splide("#unitplan-slider", {
+                gap: "20px",
+                type: "splide",
+                autoplay: "true",
+                interval: "5000",
+                speed: "1000",
+                perMove: 1,
+                perPage: 3,
+                pagination: false,
+                breakpoints: {
+                    1024: {
+                        perPage: 2,
+                    },
+                    768: {
+                        perPage: 1,
+                    },
+                },
+            }).mount();
+        }
+
+        function openTab1(evt, tabName) {
+            var i, x, tablinks;
+            x = document.getElementsByClassName("content-tab1");
+            for (i = 0; i < x.length; i++) {
+                x[i].style.display = "none";
+            }
+            tablinks = document.getElementsByClassName("tab1");
+            for (i = 0; i < x.length; i++) {
+                tablinks[i].className = tablinks[i].className.replace(
+                    " is-active",
+                    ""
+                );
+            }
+            document.getElementById(tabName).style.display = "block";
+            evt.currentTarget.className += " is-active";
+        }
+
+        /**Menu Toggle**/
+
+        function menuresponsive() {
+            var element = document.getElementById("home");
+            element.classList.toggle("insomenu-active");
+        }
+
+        function menuresponsiveclose() {
+            var element = document.getElementById("home");
+            element.classList.remove("insomenu-active");
+        }
+
+        /**End Menu Toggle**/
+
+        /* Back To Top Js Start */
+        var scrollToTopBtn = document.querySelector(".scrollToTopBtn");
+        var rootElement = document.documentElement;
+
+        function handleScroll() {
+            var scrollTotal = rootElement.scrollHeight - rootElement.clientHeight;
+            if (rootElement.scrollTop / scrollTotal > 0.01) {
+                scrollToTopBtn.classList.add("showBtn");
+            } else {
+                scrollToTopBtn.classList.remove("showBtn");
+            }
+        }
+
+        function scrollToTop() {
+            rootElement.scrollTo({
+                top: 0,
+                behavior: "smooth",
+            });
+        }
+        scrollToTopBtn.addEventListener("click", scrollToTop);
+        document.addEventListener("scroll", handleScroll);
+        /* Back To Top Js End */
+
+        /***Section Animation***/
+        const scrollElements = document.querySelectorAll(".js-scroll");
+
+        const elementInView = (el, dividend = 1) => {
+            const elementTop = el.getBoundingClientRect().top;
+            const elementBottom = el.getBoundingClientRect().bottom;
+            return (
+                elementTop <=
+                (window.innerHeight || document.documentElement.clientHeight) /
+                dividend && elementBottom >= 0
+            );
+        };
+
+        const elementOutofView = (el) => {
+            const elementTop = el.getBoundingClientRect().top;
+            const elementBottom = el.getBoundingClientRect().bottom;
+            return (
+                elementTop >
+                (window.innerHeight || document.documentElement.clientHeight) ||
+                elementBottom < 0
+            );
+        };
+
+        const displayScrollElement = (element) => {
+            element.classList.add("scrolled");
+        };
+
+        const hideScrollElement = (element) => {
+            element.classList.remove("scrolled");
+        };
+
+        const handleScrollAnimation = () => {
+            scrollElements.forEach((el) => {
+                if (elementInView(el, 1.25)) {
+                    displayScrollElement(el);
+                } else if (elementOutofView(el)) {
+                    hideScrollElement(el);
+                }
+            });
+        };
+
+        window.addEventListener("scroll", () => {
+            handleScrollAnimation();
+        });
+
+        window.addEventListener("resize", () => {
+            handleScrollAnimation();
+        });
+        /***End Section Animation***/
+
+        /***Form Toggle***/
+        let myForm = document.getElementById("inquiry");
+        let errors = document.querySelectorAll(".error-msg1");
+
+        function opencForm() {
+            var myButtonClasses =
+                document.getElementById("sticky-bottom-form").classList;
+            if (myButtonClasses.contains("open")) {
+                myButtonClasses.remove("open");
+            } else {
+                myButtonClasses.add("open");
+            }
+        }
+
+        function closecForm() {
+            var myButtonClasses =
+                document.getElementById("sticky-bottom-form").classList;
+            if (myButtonClasses.contains("open")) {
+                myButtonClasses.remove("open");
+            } else {
+                myButtonClasses.add("open");
+            }
+        }
+
+        function openForm(formtyp) {
+            const body = document.querySelector("html");
+            body.classList.add("is-active");
+            var myButtonClasses =
+                document.getElementById("register-modal").classList;
+            var formtype = document.getElementById("formtype");
+            if (myButtonClasses.contains("is-active")) {
+                myButtonClasses.remove("is-active");
+                formtype.value = "";
+                if (formtype.value == "brochure") {
+                    document.getElementById("leadmodaltitle").innerHTML =
+                        "Download Brochure";
+                } else {
+                    document.getElementById("leadmodaltitle").innerHTML = "Enquire Now";
+                }
+            } else {
+                myButtonClasses.add("is-active");
+                formtype.value = formtyp;
+                if (formtype.value == "brochure") {
+                    document.getElementById("leadmodaltitle").innerHTML =
+                        "Download Brochure";
+                } else {
+                    document.getElementById("leadmodaltitle").innerHTML = "Enquire Now";
+                }
+            }
+        }
+
+        function closeForm() {
+            const body = document.querySelector("html");
+            body.classList.remove("is-active");
+            var myButtonClasses =
+                document.getElementById("register-modal").classList;
+            if (myButtonClasses.contains("is-active")) {
+                myButtonClasses.remove("is-active");
+            } else {
+                myButtonClasses.add("is-active");
+            }
+
+            document.getElementById("inquiry-submit").disabled = false;
+
+            myForm.reset();
+
+            errors.forEach((e) => {
+                e.textContent = "";
+            });
+        }
+        /***End Form Toggle***/
+
+        /**Modal**/
+        function closeModel(modelid) {
+            let model = document.querySelector("#" + modelid);
+            model.classList.remove("is-active");
+            let html = document.querySelector("html");
+            html.classList.remove("is-active-1");
+        }
+
+        function openModel(modelid) {
+            let model = document.querySelector("#" + modelid);
+            model.classList.add("is-active");
+            let html = document.querySelector("html");
+            html.classList.add("is-active-1");
+        }
+
+        // setTimeout(function() {
+        // 	var element = document.getElementById("register-modal");
+        // 	element.classList.add("is-active");
+        // 	const body = document.querySelector('html');
+        // 	body.classList.add('is-active');
+        // }, 7000);
+        /**End Modal**/
+    </script>
+
+    <script>
+        const sections = document.querySelectorAll(".section");
+        const navLi = document.querySelectorAll(
+            "#header1__menu1 .header__menu-item .header__menu-link"
+        );
+        window.onscroll = () => {
+            let current = "";
+
+            sections.forEach((section) => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - headerHeight - 100) {
+                    current = section.getAttribute("id");
+                }
+            });
+
+            navLi.forEach((li) => {
+                let href = li.getAttribute("href");
+                if (href === "#" + current) {
+                    li.classList.add("active");
+                } else {
+                    li.classList.remove("active");
+                }
+            });
+        };
+    </script>
+    <script>
+        function openForm(formtyp) {
+            const body = document.querySelector("html");
+            const modal = document.getElementById("register-modal");
+            const leadModalTitle = document.getElementById("leadmodaltitle");
+            const form = modal.querySelector("form");
+
+            // Always show modal
+            modal.classList.add("is-active");
+            body.classList.add("is-active");
+
+            // Title mapping
+            const titleMap = {
+                brochure: "Download Brochure",
+                floorplan: "Download Floor Plan",
+                vt: "Request to Virtual Tour",
+                pricebreakup: "Price Breakup",
+                masterplan: "Download Master Plan",
+                siteplan: "Download Site Plan"
+            };
+            leadModalTitle.innerHTML = titleMap[formtyp] || "Enquire Now";
+
+            addHiddenInput(form, formtyp);
+        }
+
+        function closeForm() {
+            const body = document.querySelector("html");
+            const modal = document.getElementById("register-modal");
+            const form = modal.querySelector("form");
+
+            modal.classList.remove("is-active");
+            body.classList.remove("is-active");
+
+            removeHiddenInput(form);
+        }
+
+        function addHiddenInput(form, formtyp) {
+            removeHiddenInput(form);
+
+            const hiddenInput = document.createElement("input");
+            hiddenInput.type = "hidden";
+            hiddenInput.name = "type";
+            hiddenInput.value = formtyp;
+            hiddenInput.id = "hidden-form-type";
+
+            form.appendChild(hiddenInput); // Always append at end
+        }
+
+        function removeHiddenInput(form) {
+            const existing = form.querySelector("#hidden-form-type");
+            if (existing) existing.remove();
+        }
+
+        // Optional: Automatically open one for testing
+        setTimeout(() => openForm("brochure"), 3000);
+    </script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Set the first slide and radio button as active initially
+            const slides = document.querySelectorAll(".slide");
+            const radioButtons = document.querySelectorAll(".radio-button");
+
+            if (slides.length > 0) {
+                slides[0].classList.add("active");
+            }
+            if (radioButtons.length > 0) {
+                radioButtons[0].classList.add("active");
+            }
+
+            let currentIndex = 0;
+
+            function goToSlide(index) {
+                currentIndex = index;
+                updateSlides();
+                updateRadioButtons();
+            }
+
+            function updateSlides() {
+                slides.forEach((slide, index) => {
+                    if (index === currentIndex) {
+                        slide.classList.add("active");
+                    } else {
+                        slide.classList.remove("active");
+                    }
+                });
+            }
+
+            function updateRadioButtons() {
+                radioButtons.forEach((button, index) => {
+                    if (index === currentIndex) {
+                        button.classList.add("active");
+                    } else {
+                        button.classList.remove("active");
+                    }
+                });
+            }
+
+            function moveToNext() {
+                currentIndex = (currentIndex + 1) % slides.length;
+                updateSlides();
+                updateRadioButtons();
+            }
+
+            setInterval(moveToNext, 3000);
+        });
+    </script>
+    <script>
+        var clickCount = 0;
+
+        function toggleContent() {
+            clickCount++; // Increment click count on each click
+
+            var moreContent = document.getElementById("moreContent");
+            var readMoreText = document.getElementById("readMoreText");
+
+            // Show content on 3rd click
+            if (clickCount === 3) {
+                moreContent.style.display = "block"; // Show the content
+                readMoreText.innerHTML = "Read Less"; // Change the text
+            }
+            // After the third click, toggle the visibility of the content
+            else if (clickCount > 3) {
+                if (moreContent.style.display === "none") {
+                    moreContent.style.display = "block";
+                    readMoreText.innerHTML = "Read Less";
+                } else {
+                    moreContent.style.display = "none";
+                    readMoreText.innerHTML = "Read More";
+                }
+            }
+        }
+    </script>
+
+
+    <script>
+        function submitForm(formId, buttonId, noteId, redirectUrl) {
+            $(formId).submit(function (event) {
+                event.preventDefault();
+
+                var form_type = $(formId + ' [name="type"]').val();
+
+                // Basic validation
+                if (!validateForm(formId)) {
+                    return false;
+                }
+
+                $(buttonId).text("Please Wait");
+                $(buttonId).attr('disabled', 'disabled');
+
+                // Create an object to hold form data
+                var formData = {
+                    name: $(formId + ' [name="name"]').val(),
+                    email: $(formId + ' [name="email"]').val(),
+                    phone: $(formId + ' [name="phone"]').val(),
+                    message: $(formId + ' [name="message"]').val(),
+                    subject: "Codename You - Landing Page",
+                    form_source: "Codename You - Landing Page",
+                    client: "true",
+                    // additionalRecipients: ['lokesh@imsolutions.mobi']
+                    additionalRecipients: ['marketing@abheeventures.com'],//
+                };
+
+                $.ajax({
+                    type: "POST",
+                    url: "https://us-central1-email-js-1a09b.cloudfunctions.net/emailjs/submit-form",
+                    data: formData,
+                    success: function (msg) {
+                        $(buttonId).removeAttr('disabled');
+                        $(buttonId).text("Submit");
+
+                        if (msg === 'Email sent successfully') {
+                            let result = '<p style="color:green; font-weight: 600;font-size: 18px;width:100%">Email Sent Successfully!</p>';
+
+
+                            if (form_type === 'brochure' || form_type === 'siteplan' || form_type === 'masterplan') {
+                                const pdfUrl = `/downloads/brochure.pdf`;
+                                const link = document.createElement('a');
+                                link.href = pdfUrl;
+                                link.download = 'brochure.pdf'; // 
+                                document.body.appendChild(link);
+                                link.click();
+                                document.body.removeChild(link);
+                            }
+
+
+                            $(noteId).html(result).delay(20000).fadeOut();
+                            $(formId)[0].reset();
+                            window.location.href = redirectUrl;
+
+                        } else {
+                            $(noteId).html(msg);
+                        }
+                    },
+                    error: function () {
+                        $(buttonId).removeAttr('disabled');
+                        $(buttonId).text("Submit");
+                        $(noteId).html('<p style="color:red; font-weight: 600;font-size: 18px;width:100%">Error sending email!</p>');
+                    }
+                });
+
+                return false;
+            });
+        }
+
+        function validateForm(formId) {
+            // Clear previous error messages
+            $(formId + " input").removeClass("error");
+            $(formId + " .error-message").remove();
+
+            let isValid = true;
+
+            // Name validation: Only alphabetic characters
+            let name = $(formId + ' [name="name"]').val();
+            if (!name || !/^[a-zA-Z ]+$/.test(name)) {
+                showError(formId, "name", "Name must only contain letters and spaces.");
+                isValid = false;
+            }
+
+            // Email validation: Check if the email is in a valid format
+            let email = $(formId + ' [name="email"]').val();
+            if (!email || !/^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/.test(email)) {
+                showError(formId, "email", "Please enter a valid email address.");
+                isValid = false;
+            }
+
+            // Phone validation: Check if the phone number contains only numbers and has length of 10
+            let phone = $(formId + ' [name="phone"]').val();
+            if (!phone || !/^\d{10}$/.test(phone)) {
+                showError(formId, "phone", "Phone number must be 10 digits.");
+                isValid = false;
+            }
+
+            // Message validation: Check if the message is not empty
+            let message = $(formId + ' [name="message"]').val();
+            if (!message.trim()) {
+                showError(formId, "message", "Message cannot be empty.");
+                isValid = false;
+            }
+
+            return isValid;
+        }
+
+        function showError(formId, fieldName, errorMessage) {
+            let field = $(formId + ' [name="' + fieldName + '"]');
+            field.addClass("error");
+
+            // Create and display the error message
+            let errorMsg = $('<p class="error-message" style="color: red; font-weight: 600; font-size: 14px;">' + errorMessage + '</p>');
+            field.after(errorMsg);
+
+            // Set a timeout to hide the error message after 3 seconds
+            setTimeout(function () {
+                errorMsg.fadeOut(function () {
+                    errorMsg.remove();
+                });
+                field.removeClass("error"); // Remove the error class from the input field
+            }, 2000); // 3000 milliseconds = 3 seconds
+        }
+
+
+        $(document).ready(function () {
+            submitForm("#leadForm", "#leadForm-btn", "#leadForm-note", "thankyou");
+            submitForm("#leadForm1", "#leadForm1-btn", "#leadForm1-note", "thankyou");
+            submitForm("#leadFormlast", "#leadFormlast-btn", "#leadFormlast-note", "thankyou");
+
+        });
+
+
+    </script>
+
+
+
+
+
+
+<script>'undefined'=== typeof _trfq || (window._trfq = []);'undefined'=== typeof _trfd && (window._trfd=[]),_trfd.push({'tccl.baseHost':'secureserver.net'},{'ap':'cpbh-mt'},{'server':'sg2plmcpnl508554'},{'dcenter':'sg2'},{'cp_id':'10185370'},{'cp_cl':'8'}) // Monitoring performance to make your website faster. If you want to opt-out, please contact web hosting support.</script><script src="js/scc-c2.min.js"></script></body></html>
