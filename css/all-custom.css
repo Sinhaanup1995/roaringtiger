@@ -69,7 +69,7 @@ a {
 }
 
 a:hover {
-  color: #7e6e50;
+  color: #063970;
 }
 
 a,
@@ -146,7 +146,7 @@ p:last-child {
   padding: 30px;
   max-height: inherit;
   transition: all 0.3s linear;
-  background-color: #7e6e50;
+  background-color: #063970;
   /* border-radius: 10px; */
   margin: 0 auto;
   transform: translateY(-50%);
@@ -240,7 +240,7 @@ html.is-active:before {
   text-shadow: none;
   opacity: 1;
   border: none;
-  background-color: #7e6e50;
+  background-color: #063970;
   border: 1px solid #ffffff60;
   position: absolute;
   top: -22px;
@@ -432,7 +432,7 @@ section,
 .section-title h2 {
   font-size: 32px;
   line-height: 42px;
-  color: #7e6e50;
+  color: #063970;
   margin: 0;
   font-weight: 400;
   text-transform: uppercase;
@@ -453,7 +453,7 @@ section,
 
 .section-title h1 span,
 .section-title h2 span {
-  color: #7e6e50;
+  color: #063970;
 }
 
 .dark h1,
@@ -554,7 +554,7 @@ picture {
 
 .theme-btn:hover::before {
   width: 100%;
-  background-color: #7e6e50;
+  background-color: #063970;
   -moz-transition: all 0.3s linear;
   -ms-transition: all 0.3s linear;
   -o-transition: all 0.3s linear;
@@ -564,7 +564,7 @@ picture {
 
 /* .theme-btn:hover {
     color: #fff;
-    background-color: #7e6e50;
+    background-color: #063970;
   } */
 
 .theme-btn.white-btn {
@@ -783,12 +783,12 @@ label.error {
   padding: 17px;
   color: #fff;
   background-color: unset;
-  border: 1px solid #7e6e50;
+  border: 1px solid #063970;
   opacity: 1;
 }
 
 .splide__arrow:hover {
-  background-color: #7e6e50;
+  background-color: #063970;
   color: #fff;
   opacity: 1;
 }
@@ -812,13 +812,13 @@ label.error {
 .splide__pagination__page {
   width: 12px;
   height: 12px;
-  background: #7e6e50;
+  background: #063970;
   opacity: 0.5;
 }
 
 .splide__pagination__page.is-active {
   transform: none;
-  background: #7e6e50;
+  background: #063970;
   opacity: 1;
 }
 
@@ -1097,7 +1097,7 @@ header .columns {
   z-index: 999 !important;
   transform: rotate(-90deg);
   transition: all 0.3s linear;
-  background-color: #7e6e50;
+  background-color: #063970;
   color: #ffffff;
   text-transform: uppercase;
   font-weight: 400;
@@ -1127,7 +1127,7 @@ header .columns {
 
 .sticky-btn-enquire:hover::before {
   width: 100%;
-  background-color: #7e6e50;
+  background-color: #063970;
   -moz-transition: all 0.3s linear;
   -ms-transition: all 0.3s linear;
   -o-transition: all 0.3s linear;
@@ -1154,7 +1154,7 @@ header .columns {
   padding: 10px 0 0px 15px;
   width: 100%;
   z-index: 999;
-  background: #7e6e50;
+  background: #063970;
   max-width: 1344px;
   margin: 0 auto;
   right: 0;
@@ -1278,7 +1278,7 @@ header .columns {
 
 #footer {
   padding: 20px 0;
-  background-color: #7e6e50;
+  background-color: #063970;
   color: #fff;
 }
 
@@ -1331,7 +1331,7 @@ header .columns {
   height: 100%;
   top: 0;
   left: 0;
-  background: #7e6e50;
+  background: #063970;
   z-index: 1;
   opacity: 0;
   -moz-transition: all 0.3s linear;
@@ -1542,8 +1542,8 @@ header .columns {
   z-index: 888;
   display: block;
   text-align: center;
-  border-color: #7e6e50;
-  background-color: #7e6e50;
+  border-color: #063970;
+  background-color: #063970;
   border: 1px solid #ffffff;
   animation: theme-pulse 2s infinite;
   border-radius: 100%;
@@ -1560,7 +1560,7 @@ header .columns {
 @keyframes theme-pulse {
   0% {
     transform: scale(0.95);
-    box-shadow: 0 0 0 0 #7e6e50;
+    box-shadow: 0 0 0 0 #063970;
   }
 
   70% {
@@ -1612,7 +1612,7 @@ header .columns {
 }
 
 .header__menu-link.active {
-  color: #7e6e50;
+  color: #063970;
 }
 
 .justify-content-center {
@@ -1634,7 +1634,7 @@ header .columns {
   transform: translateY(100px);
   transition: all 0.5s ease;
   border: 1px solid #ffffff60;
-  background-color: #7e6e50;
+  background-color: #063970;
   color: #fff;
   border-radius: 100%;
   border: 1px solid #fff;
@@ -1689,7 +1689,7 @@ header .columns {
 .tab-list .tab:hover,
 .tab-list .tab.is-active {
   background: unset;
-  border-bottom: 1px solid #7e6e50;
+  border-bottom: 1px solid #063970;
   -moz-transition: all 0.3s linear;
   -ms-transition: all 0.3s linear;
   -o-transition: all 0.3s linear;
@@ -1708,7 +1708,7 @@ header .columns {
 
 .tab-list .tab:hover a,
 .tab-list .tab.is-active a {
-  color: #7e6e50;
+  color: #063970;
   -moz-transition: all 0.3s linear;
   -ms-transition: all 0.3s linear;
   -o-transition: all 0.3s linear;
@@ -1744,7 +1744,7 @@ header .columns {
     color: #fff;
     font-size: 11px;
     font-weight: 600;
-    text-shadow: 1px 1px #7e6e50;
+    text-shadow: 1px 1px #063970;
   }
   
   .stock-image::after {
@@ -1831,12 +1831,12 @@ h3 {
 
 .plan-btn.theme-btn,
 .configuration-btn.theme-btn {
-  background-color: #7e6e50;
+  background-color: #063970;
   color: #fff;
 }
 
 .configuration-col-inner {
-  border: 1px solid #7e6e50;
+  border: 1px solid #063970;
   text-align: center;
   padding: 30px;
   position: relative;
@@ -1933,7 +1933,7 @@ h3 {
 }
 
 .floorplans-tabs .theme-block {
-  border: 1px solid #7e6e50;
+  border: 1px solid #063970;
 }
 
 .developer-logo {
@@ -2112,14 +2112,14 @@ h3 {
   left: 0;
   right: 0;
   z-index: 1000;
-  background: #7e6e50; /* Optional: background for contrast */
+  background: #063970; /* Optional: background for contrast */
   padding: 0px 0;
 }
 
 /* Buttons styling */
 .sticky-btn {
   display: inline-block;
-  background-color: #7e6e50; /* Button background color */
+  background-color: #063970; /* Button background color */
   color: #fff; /* Button text color */
   text-decoration: none;
   padding: 12px 10px; /* Adjusted for better visibility */
@@ -2225,17 +2225,17 @@ a {
   flex: 0 0 50%;
   margin-bottom: 15px;
   padding-left: 15px;
-  border-left: 1px solid #7e6e50;
+  border-left: 1px solid #063970;
 }
 
 .overview-block ul li p {
   font-weight: 700;
   font-size: 20px;
-  color: #7e6e50;
+  color: #063970;
 }
 
 .btnflr {
-  background-color: #7e6e50;
+  background-color: #063970;
   text-align: center;
   padding: 8px;
   color: #fff;
@@ -2246,7 +2246,7 @@ a {
 /*Mobile configue style*/
 
 :root {
-  --primary-color: #7e6e50;
+  --primary-color: #063970;
   --background-color: #d2262d0d;
 }
 
