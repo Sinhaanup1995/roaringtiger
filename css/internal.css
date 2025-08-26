@@ -1,5 +1,5 @@
         :root {
-            --primary-color: #7e6e50;
+            --primary-color: #063970;
             --background-color: #D2262D0D;
         }
 
@@ -510,24 +510,24 @@
         }
 
         .swiper-pagination-bullet {
-            background: #7e6e50 !important;
+            background: #063970 !important;
             /* Change pagination bullet color */
         }
 
         .swiper-pagination-bullet-active {
-            background: #7e6e50 !important;
+            background: #063970 !important;
             /* Change active pagination bullet color */
         }
 
         .swiper-button-next,
         .swiper-button-prev {
-            color: #7e6e50 !important;
+            color: #063970 !important;
             /* Change navigation button color */
         }
 
         .swiper-button-next:hover,
         .swiper-button-prev:hover {
-            color: #7e6e50 !important;
+            color: #063970 !important;
             /* Change hover color for navigation buttons */
         }
         .video-banner {
